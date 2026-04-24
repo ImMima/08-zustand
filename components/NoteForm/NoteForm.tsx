@@ -49,6 +49,7 @@ const NoteForm = () => {
           name="title"
           className={css.input}
           onChange={handleChange}
+          value={draft.title}
         />
       </div>
 
@@ -60,6 +61,7 @@ const NoteForm = () => {
           rows={8}
           className={css.textarea}
           onChange={handleChange}
+          value={draft.content}
         />
       </div>
 
@@ -70,6 +72,7 @@ const NoteForm = () => {
           name="tag"
           className={css.select}
           onChange={handleChange}
+          value={draft.tag}
         >
           <option value="Todo">Todo</option>
           <option value="Work">Work</option>

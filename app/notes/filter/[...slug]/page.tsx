@@ -25,7 +25,7 @@ export async function generateMetadata({
     openGraph: {
       title: title,
       description: description,
-      url: "",
+      url: "https://08-zustand-pearl.vercel.app/",
       siteName: "NoteHub",
       images: [
         {
